@@ -1,0 +1,7 @@
+﻿Windows x64，.NET Framework 4.8。在本目录打开 PowerShell，执行
+.\B\make.cmd .\project .\build --ui
+使用新的空输出目录。生成桌宠.exe、预览和测试报告。程序也支持 --reel demo.gif 生成演示动图，--arms arms.gif 可预览键鼠联动。
+project/set0.png、set1.png 和 set2.png 为 A、B、C 三套原图。Fusion.cs 负责图集取样、透明合成、联动骨架、动作调度和动图导出。
+基于 https://github.com/yuntu2026/yt-keyboard-pet 修改，原项目许可见 LICENSE.txt，第三方角色素材不在该许可范围内。
+
+
